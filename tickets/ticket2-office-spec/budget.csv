@@ -1,0 +1,39 @@
+﻿role,component,model,price_kzt,source,date
+accountant,CPU,"Intel Core i3-12100, LGA1700, OEM",64800,https://shop.kz/offer/protsessor-intel-core-i3-12100-lga1700-oem/,2026-11-22
+accountant,Motherboard,"Gigabyte H610M H V3 DDR4, LGA1700",38990,https://shop.kz/offer/materinskaya-plata-gigabyte-h610m-h-v3-ddr4-lga1700/,2026-11-22
+accountant,Memory,"DDR4 16 GB 3200 MHz GeIL Orion (2x8 GB Kit)",83990,https://shop.kz/offer/ddr-4-dimm-16-gb-3200-mhz-geil-orion-2x-8-gb-kit-box-gog416gb3200c16bdc/,2026-11-22
+accountant,Storage,"Kingston NV3 1 TB, M.2, PCIe 4.0",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+accountant,PSU,"MSI MAG A500N-H 500W 80 PLUS",14590,https://shop.kz/offer/blok-pitaniya-atx-500-w-msi-mag-a500n-h/,2026-11-22
+accountant,Case,"Ocypus Gamma C60 WH, White",16690,https://shop.kz/offer/korpus-ocypus-gamma-c60-wh-white/,2026-11-22
+accountant,Monitor,"Xiaomi G27Qi 2026 27"" IPS WQHD",99990,https://shop.kz/offer/monitor-27-xiaomi-g27qi-2026-black/,2026-11-22
+accountant,OS,"Microsoft Windows 11 Home, 64-bit, USB",82990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-usb/,2026-11-22
+accountant,TOTAL,Accountant Workstation Subtotal,487930,,2026-11-22
+sales,CPU,"AMD Ryzen 5 5600GT, AM4, OEM",95990,https://shop.kz/offer/protsessor-amd-ryzen-5-5600gt-am4-oem/,2026-11-22
+sales,Motherboard,"MSI B550-A PRO, AM4",54990,https://shop.kz/offer/materinskaya-plata-msi-b550-a-pro-am4/,2026-11-22
+sales,Memory,"Kingston FURY Beast DDR4 32GB (2x16GB) 3200MHz",241800,https://shop.kz/offer/komplekt-moduley-pamyati-kingston-fury-beast-kf432c16bb1k2-32-ddr4-32gb-kit-2x16gb-3200mhz/,2026-11-22
+sales,Storage,"Kingston NV3 1 TB, M.2, PCIe 4.0",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+sales,PSU,"MSI MAG A500N-H 500W 80 PLUS",14590,https://shop.kz/offer/blok-pitaniya-atx-500-w-msi-mag-a500n-h/,2026-11-22
+sales,Case,"Ocypus Gamma C60 WH, White",16690,https://shop.kz/offer/korpus-ocypus-gamma-c60-wh-white/,2026-11-22
+sales,Monitor,"iiyama ProLite XU2493HSU-B7 24"" IPS FHD",65990,https://shop.kz/offer/monitor-24-iiyama-prolite-xu2493hsu-b7-black/,2026-11-22
+sales,OS,"Microsoft Windows 11 Home, 64-bit, USB",82990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-usb/,2026-11-22
+sales,TOTAL,Sales Manager Workstation Subtotal,658630,,2026-11-22
+developer,CPU,"AMD Ryzen 5 7600X, AM5, OEM",94200,https://shop.kz/offer/protsessor-amd-ryzen-5-7600x-am5-oem/,2026-11-22
+developer,Motherboard,"MSI PRO B650M-B, AM5",54990,https://shop.kz/offer/materinskaya-plata-msi-pro-b650m-b-am5/,2026-11-22
+developer,Memory,"Team Group T-Force Delta RGB DDR5 32GB (2x16GB) 6000MHz",324990,https://shop.kz/offer/ddr-5-dimm-32-gb-6000-mhz-team-group-t-force-delta-rgb-2x-16-gb-kit-black-box/,2026-11-22
+developer,Storage,"Kingston NV3 1 TB, M.2, PCIe 4.0",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+developer,PSU,"MSI MAG A500N-H 500W 80 PLUS",14590,https://shop.kz/offer/blok-pitaniya-atx-500-w-msi-mag-a500n-h/,2026-11-22
+developer,Case,"Ocypus Gamma C60 WH, White",16690,https://shop.kz/offer/korpus-ocypus-gamma-c60-wh-white/,2026-11-22
+developer,Monitor,"Xiaomi G27Qi 2026 27"" IPS WQHD",99990,https://shop.kz/offer/monitor-27-xiaomi-g27qi-2026-black/,2026-11-22
+developer,OS,"Ubuntu Desktop 24.04 LTS (GPL/Canonical Commercial Use)",0,https://ubuntu.com/download/desktop,2026-11-22
+developer,TOTAL,Web Developer Workstation Subtotal,691440,,2026-11-22
+designer,CPU,"AMD Ryzen 5 7500F, AM5, OEM",69990,https://shop.kz/offer/protsessor-amd-ryzen-5-7500f-am5-oem/,2026-11-22
+designer,Motherboard,"MSI PRO B650M-B, AM5",54990,https://shop.kz/offer/materinskaya-plata-msi-pro-b650m-b-am5/,2026-11-22
+designer,Memory,"Team Group T-Force Delta RGB DDR5 32GB (2x16GB) 6000MHz",324990,https://shop.kz/offer/ddr-5-dimm-32-gb-6000-mhz-team-group-t-force-delta-rgb-2x-16-gb-kit-black-box/,2026-11-22
+designer,GPU,"Gainward GeForce RTX 4060 Ti Pegasus 8GB",259990,https://shop.kz/offer/videokarta-gainward-rtx-4060-ti-pegasus-8-gb-geforce-rtx-4060-ti/,2026-11-22
+designer,Storage,"Kingston NV3 1 TB, M.2, PCIe 4.0",85990,https://shop.kz/offer/ssd-nakopitel-1-tb-kingston-nv3-m-2-pcie-4-0/,2026-11-22
+designer,PSU,"MSI MAG A650BN 650W 80 PLUS Bronze",24590,https://shop.kz/offer/blok-pitaniya-atx-650-w-msi-mag-a650bn/,2026-11-22
+designer,Case,"Ocypus Gamma C60 WH, White",16690,https://shop.kz/offer/korpus-ocypus-gamma-c60-wh-white/,2026-11-22
+designer,Monitor,"Xiaomi G27Qi 2026 27"" IPS WQHD",99990,https://shop.kz/offer/monitor-27-xiaomi-g27qi-2026-black/,2026-11-22
+designer,OS,"Microsoft Windows 11 Home, 64-bit, USB",82990,https://shop.kz/offer/microsoft-windows-11-home-64-bit-usb/,2026-11-22
+designer,TOTAL,Designer Workstation Subtotal,1019320,,2026-11-22
+GRAND_TOTAL,ALL,All 4 Workstations + Monitors + Licensed OS,2857320,,2026-11-22

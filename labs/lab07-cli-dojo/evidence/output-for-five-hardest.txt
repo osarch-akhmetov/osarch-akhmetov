@@ -1,0 +1,287 @@
+=== 7: count dll files in System32 === 
+3648
+=== 13: who listens on port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1740
+  TCP    [::]:135               [::]:0                 LISTENING       1740
+=== 16: svchost.exe services === 
+
+Имя образа                     PID Службы                                      
+========================= ======== ============================================
+svchost.exe                   1568 BrokerInfrastructure, DcomLaunch, PlugPlay, 
+                                   Power, SystemEventsBroker                   
+svchost.exe                   1740 RpcEptMapper, RpcSs                         
+svchost.exe                   1792 LSM                                         
+svchost.exe                   2040 CoreMessagingRegistrar                      
+svchost.exe                    736 nsi                                         
+svchost.exe                   2052 Dnscache                                    
+svchost.exe                   2084 netprofm                                    
+svchost.exe                   2092 Dhcp                                        
+svchost.exe                   2116 NcbService                                  
+svchost.exe                   2248 DisplayEnhancementService                   
+svchost.exe                   2284 hidserv                                     
+svchost.exe                   2292 WinHttpAutoProxySvc                         
+svchost.exe                   2584 Wcmsvc                                      
+svchost.exe                   2636 TimeBrokerSvc                               
+svchost.exe                   2904 EventLog                                    
+svchost.exe                   2928 Schedule                                    
+svchost.exe                   2988 ProfSvc                                     
+svchost.exe                   2996 Themes                                      
+svchost.exe                   3024 SysMain                                     
+svchost.exe                   3040 EventSystem                                 
+svchost.exe                   3204 SENS                                        
+svchost.exe                   3244 CryptSvc                                    
+svchost.exe                   3436 UserManager                                 
+svchost.exe                   3524 FontCache                                   
+svchost.exe                   3532 AudioEndpointBuilder                        
+svchost.exe                   3716 Audiosrv                                    
+svchost.exe                   3768 TextInputManagementService                  
+svchost.exe                   3844 DusmSvc                                     
+svchost.exe                   3900 StateRepository                             
+svchost.exe                   3940 WlanSvc                                     
+svchost.exe                   3996 ShellHWDetection                            
+svchost.exe                   3576 Winmgmt                                     
+svchost.exe                   4144 BFE, mpssvc                                 
+svchost.exe                   4252 LanmanWorkstation                           
+svchost.exe                   4416 DispBrokerDesktopSvc                        
+svchost.exe                   4620 NlaSvc                                      
+svchost.exe                   4680 LanmanServer                                
+svchost.exe                   3704 camsvc                                      
+svchost.exe                   6128 DPS                                         
+svchost.exe                   6236 iphlpsvc                                    
+svchost.exe                   6256 TrkWks                                      
+svchost.exe                   6276 WpnService                                  
+svchost.exe                   6284 StiSvc                                      
+svchost.exe                   6308 IKEEXT                                      
+svchost.exe                   6352 WSAIFabricSvc                               
+svchost.exe                   6380 DiagTrack                                   
+svchost.exe                   7980 DeviceAssociationService                    
+svchost.exe                  10280 DoSvc                                       
+svchost.exe                  10492 RmSvc                                       
+svchost.exe                  11056 TokenBroker                                 
+svchost.exe                  11184 Appinfo                                     
+svchost.exe                  11420 CDPSvc                                      
+svchost.exe                  12020 PcaSvc                                      
+svchost.exe                  19396 StorSvc                                     
+svchost.exe                   8664 lfsvc                                       
+svchost.exe                   1156 SSDPSRV                                     
+svchost.exe                  21724 SstpSvc                                     
+svchost.exe                  22128 RasMan                                      
+svchost.exe                  21352 seclogon                                    
+svchost.exe                  23688 InventorySvc                                
+svchost.exe                   7596 whesvc                                      
+svchost.exe                  25972 LicenseManager                              
+svchost.exe                  24948 InstallService                              
+svchost.exe                   2780 QWAVE                                       
+svchost.exe                  14716 bthserv                                     
+svchost.exe                  10092 fdPHost                                     
+svchost.exe                   6516 FDResPub                                    
+svchost.exe                  20724 PolicyAgent                                 
+svchost.exe                  14048 DsSvc                                       
+svchost.exe                   6460 AppXSvc                                     
+svchost.exe                   5124 CDPUserSvc_9b3d459                          
+svchost.exe                  18552 webthreatdefusersvc_9b3d459                 
+svchost.exe                  20520 lmhosts                                     
+svchost.exe                  10760 cbdhsvc_9b3d459                             
+svchost.exe                   3308 UdkUserSvc_9b3d459                          
+svchost.exe                  11260 BITS                                        
+svchost.exe                   4692 WdiSystemHost                               
+svchost.exe                  16080 PimIndexMaintenanceSvc_9b3d459,             
+                                   UnistoreSvc_9b3d459, UserDataSvc_9b3d459    
+svchost.exe                  12088 NPSMSvc_9b3d459                             
+svchost.exe                  20000 wuqisvc                                     
+svchost.exe                  20812 DevicesFlowUserSvc_9b3d459                  
+svchost.exe                  19780 gpsvc                                       
+svchost.exe                  20156 WpnUserService_9b3d459                      
+svchost.exe                  25572 WerSvc                                      
+=== 17: logs modified in last 7 days === 
+
+"DirectX.log"
+"DISM"
+"DPX"
+"MoSetup"
+"SDILog"
+"SetupCleanupTask"
+"SystemRestore"
+"WinREAgent"
+"CbsPersist_20261119100714.cab"
+"CbsPersist_20261122134755.cab"
+"CbsPersist_20261122143305.cab"
+"CbsPersist_20261124111210.cab"
+"CbsPersist_20261124184903.cab"
+"0000000001-0000000000.log"
+"0000000002-0000000000.log"
+"0000000003-0000000000.log"
+"0000000004-0000000000.log"
+"0000000005-0000000000.log"
+"0000000006-0000000000.log"
+"0000000006-0000000001.log"
+"0000000007-0000000000.json"
+"0000000007-0000000000.log"
+"0000000007-0000000001.log"
+"0000000007-0000000002.log"
+"0000000008-0000000000.json"
+"0000000008-0000000000.log"
+"0000000009-0000000000.json"
+"0000000009-0000000000.log"
+"0000000009-0000000001.log"
+"0000000009-0000000002.log"
+"0000000009-0000000003.log"
+"0000000009-0000000004.log"
+"0000000009-0000000005.log"
+"0000000009-0000000006.log"
+"0000000010-0000000000.log"
+"0000000010-0000000001.log"
+"0000000010-0000000002.log"
+"0000000010-0000000003.log"
+"ActionList.xml"
+"DeviceInventory.xml"
+"PFL_Package_for_RollupFix~~amd64~~26100.9457.1.0.xml"
+"UpdateAgent.Old.log"
+"service.2.etl"
+"diagerr.xml"
+"diagwrn.xml"
+"setupact.log"
+"SIH.20261119.161356.302.1.etl"
+"SIH.20261120.154319.981.1.etl"
+"SIH.20261121.143140.035.1.etl"
+"SIH.20261122.173349.061.1.etl"
+"SIH.20261123.135316.008.1.etl"
+"SIH.20261124.104404.258.1.etl"
+"SIH.20261125.105228.247.1.etl"
+"waasmedic.20261124_085747_065.etl"
+"waasmedic.20261124_085848_374.etl"
+"waasmedic.20261124_090352_320.etl"
+"waasmedic.20261124_111208_540.etl"
+"waasmedic.20261124_111413_408.etl"
+"waasmedic.20261124_124951_713.etl"
+"waasmedic.20261124_131713_630.etl"
+"waasmedic.20261124_132144_073.etl"
+"waasmedic.20261124_180835_637.etl"
+"waasmedic.20261124_184358_592.etl"
+"waasmedic.20261124_184901_454.etl"
+"waasmedic.20261124_185224_485.etl"
+"waasmedic.20261125_055355_926.etl"
+"waasmedic.20261125_060231_208.etl"
+"waasmedic.20261125_062120_084.etl"
+"waasmedic.20261125_062951_673.etl"
+"waasmedic.20261125_085954_006.etl"
+"waasmedic.20261125_090316_178.etl"
+"waasmedic.20261125_090417_020.etl"
+"waasmedic.20261125_091317_609.etl"
+"waasmedic.20261125_092945_633.etl"
+"waasmedic.20261125_110034_984.etl"
+"waasmedic.20261125_110342_105.etl"
+"waasmedic.20261125_110536_835.etl"
+"waasmedic.20261125_111342_727.etl"
+"waasmedic.20261125_111803_504.etl"
+"waasmedic.20261125_112101_463.etl"
+"waasmedic.20261125_114451_653.etl"
+"waasmedic.20261125_115351_760.etl"
+"waasmedic.20261125_120819_388.etl"
+"waasmedic.20261125_121435_441.etl"
+"WindowsUpdate.20261120.183101.889.2.etl"
+"WindowsUpdate.20261120.183101.889.3.etl"
+"WindowsUpdate.20261120.183101.889.4.etl"
+"WindowsUpdate.20261120.183101.889.5.etl"
+"WindowsUpdate.20261120.183101.889.6.etl"
+"WindowsUpdate.20261120.183101.889.7.etl"
+"WindowsUpdate.20261120.183247.946.1.etl"
+"WindowsUpdate.20261121.143112.198.1.etl"
+"WindowsUpdate.20261121.143112.198.2.etl"
+"WindowsUpdate.20261121.144247.053.1.etl"
+"WindowsUpdate.20261121.144612.895.1.etl"
+"WindowsUpdate.20261121.144612.895.2.etl"
+"WindowsUpdate.20261122.173319.139.1.etl"
+"WindowsUpdate.20261122.173319.139.10.etl"
+"WindowsUpdate.20261122.173319.139.11.etl"
+"WindowsUpdate.20261122.173319.139.12.etl"
+"WindowsUpdate.20261122.173319.139.13.etl"
+"WindowsUpdate.20261122.173319.139.14.etl"
+"WindowsUpdate.20261122.173319.139.15.etl"
+"WindowsUpdate.20261122.173319.139.16.etl"
+"WindowsUpdate.20261122.173319.139.17.etl"
+"WindowsUpdate.20261122.173319.139.18.etl"
+"WindowsUpdate.20261122.173319.139.19.etl"
+"WindowsUpdate.20261122.173319.139.2.etl"
+"WindowsUpdate.20261122.173319.139.20.etl"
+"WindowsUpdate.20261122.173319.139.21.etl"
+"WindowsUpdate.20261122.173319.139.22.etl"
+"WindowsUpdate.20261122.173319.139.23.etl"
+"WindowsUpdate.20261122.173319.139.24.etl"
+"WindowsUpdate.20261122.173319.139.25.etl"
+"WindowsUpdate.20261122.173319.139.26.etl"
+"WindowsUpdate.20261122.173319.139.27.etl"
+"WindowsUpdate.20261122.173319.139.28.etl"
+"WindowsUpdate.20261122.173319.139.29.etl"
+"WindowsUpdate.20261122.173319.139.3.etl"
+"WindowsUpdate.20261122.173319.139.30.etl"
+"WindowsUpdate.20261122.173319.139.4.etl"
+"WindowsUpdate.20261122.173319.139.5.etl"
+"WindowsUpdate.20261122.173319.139.6.etl"
+"WindowsUpdate.20261122.173319.139.7.etl"
+"WindowsUpdate.20261122.173319.139.8.etl"
+"WindowsUpdate.20261122.173319.139.9.etl"
+"WindowsUpdate.20261122.175338.311.1.etl"
+"WindowsUpdate.20261122.175538.763.1.etl"
+"WindowsUpdate.20261122.183050.225.1.etl"
+"WindowsUpdate.20261122.183050.225.10.etl"
+"WindowsUpdate.20261122.183050.225.11.etl"
+"WindowsUpdate.20261122.183050.225.2.etl"
+"WindowsUpdate.20261122.183050.225.3.etl"
+"WindowsUpdate.20261122.183050.225.4.etl"
+"WindowsUpdate.20261122.183050.225.5.etl"
+"WindowsUpdate.20261122.183050.225.6.etl"
+"WindowsUpdate.20261122.183050.225.7.etl"
+"WindowsUpdate.20261122.183050.225.8.etl"
+"WindowsUpdate.20261122.183050.225.9.etl"
+"WindowsUpdate.20261122.183447.060.1.etl"
+"WindowsUpdate.20261122.184003.721.1.etl"
+"WindowsUpdate.20261122.192218.882.1.etl"
+"WindowsUpdate.20261122.193542.262.1.etl"
+"WindowsUpdate.20261122.193542.262.10.etl"
+"WindowsUpdate.20261122.193542.262.11.etl"
+"WindowsUpdate.20261122.193542.262.12.etl"
+"WindowsUpdate.20261122.193542.262.13.etl"
+"WindowsUpdate.20261122.193542.262.14.etl"
+"WindowsUpdate.20261122.193542.262.15.etl"
+"WindowsUpdate.20261122.193542.262.16.etl"
+"WindowsUpdate.20261122.193542.262.17.etl"
+"WindowsUpdate.20261122.193542.262.2.etl"
+"WindowsUpdate.20261122.193542.262.3.etl"
+"WindowsUpdate.20261122.193542.262.4.etl"
+"WindowsUpdate.20261122.193542.262.5.etl"
+"WindowsUpdate.20261122.193542.262.6.etl"
+"WindowsUpdate.20261122.193542.262.7.etl"
+"WindowsUpdate.20261122.193542.262.8.etl"
+"WindowsUpdate.20261122.193542.262.9.etl"
+"WindowsUpdate.20261124.125331.199.1.etl"
+"WindowsUpdate.20261124.125331.199.2.etl"
+"WindowsUpdate.20261124.131048.357.1.etl"
+"WindowsUpdate.20261124.131048.357.2.etl"
+"WindowsUpdate.20261124.131048.357.3.etl"
+"WindowsUpdate.20261124.161208.479.1.etl"
+"WindowsUpdate.20261124.161208.479.2.etl"
+"WindowsUpdate.20261124.182144.032.1.etl"
+"WindowsUpdate.20261124.182144.032.10.etl"
+"WindowsUpdate.20261124.182144.032.11.etl"
+"WindowsUpdate.20261124.182144.032.12.etl"
+"WindowsUpdate.20261124.182144.032.2.etl"
+"WindowsUpdate.20261124.182144.032.3.etl"
+"WindowsUpdate.20261124.182144.032.4.etl"
+"WindowsUpdate.20261124.182144.032.5.etl"
+"WindowsUpdate.20261124.182144.032.6.etl"
+"WindowsUpdate.20261124.182144.032.7.etl"
+"WindowsUpdate.20261124.182144.032.8.etl"
+"WindowsUpdate.20261124.182144.032.9.etl"
+"WindowsUpdate.20261125.112120.450.1.etl"
+"WindowsUpdate.20261125.112120.450.2.etl"
+"WindowsUpdate.20261125.112120.450.3.etl"
+"WindowsUpdate.20261125.112120.450.4.etl"
+"WindowsUpdate.20261125.142945.805.1.etl"
+"WindowsUpdate.20261125.142945.805.2.etl"
+"WindowsUpdate.20261125.142945.805.3.etl"
+"WindowsUpdate.20261125.142945.805.4.etl"
+"WindowsUpdate.20261125.164451.841.1.etl"
+=== 18: last boot time === 
+Время загрузки системы:                  28.11.2026, 22:13:28
+Устройство загрузки:                     \Device\HarddiskVolume1
